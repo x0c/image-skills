@@ -2,7 +2,7 @@
 
 > A **Claude Code** / **Codex CLI** skill for preparing image assets: background removal, N-grid sprite-sheet to transparent GIF animation, resizing, WebP/AVIF/JPEG/PNG compression, multi-size app icon generation, and cutout-model comparison — all cross-platform (Windows/macOS/Linux) via a single Python entry point.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-5A67D8?logo=anthropic&logoColor=white)](https://claude.ai/code)
 [![Codex CLI](https://img.shields.io/badge/Codex%20CLI-Skill-10A37F?logo=openai&logoColor=white)](https://github.com/openai/codex)
 
@@ -91,7 +91,7 @@ Run `python scripts/image_assets_cli.py --help` for the full command list. See `
 
 ### License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
 
 ---
 
@@ -176,4 +176,4 @@ python scripts/image_assets_cli.py compare \
 
 ### License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
