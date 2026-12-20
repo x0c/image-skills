@@ -8,7 +8,7 @@ This is a skill (not a hosted API). It does not redistribute Codex’s bundled i
 
 **Maintained successor to [image-assets-skill](https://github.com/x0c/image-assets-skill).** The skill is still named `image-assets` and lives in `image-assets/`. The old repository is an archived landing page.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![skills.sh](https://skills.sh/b/x0c/image-skills)](https://skills.sh/x0c/image-skills)
 
 ## What it does
@@ -58,4 +58,4 @@ Note: The internal skill prompts (`SKILL.md`) are currently written in Chinese.
 
 Report problems in this repository’s [Issues](https://github.com/x0c/image-skills/issues), with redacted errors and a minimal example.
 
-[MIT](LICENSE); model licenses apply separately.
+[MITNC-1.0](LICENSE); model licenses apply separately.

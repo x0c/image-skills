@@ -8,7 +8,7 @@
 
 **这是 [image-assets-skill](https://github.com/x0c/image-assets-skill) 的后续维护仓库。** 技能名称仍为 `image-assets`，位于 `image-assets/`。旧仓库仅作归档入口。
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![skills.sh](https://skills.sh/b/x0c/image-skills)](https://skills.sh/x0c/image-skills)
 
 ## 能做什么
@@ -58,4 +58,4 @@ npx skills add x0c/image-skills -g
 
 请在本仓库 [Issues](https://github.com/x0c/image-skills/issues) 反馈，附脱敏后的错误和最小样例。
 
-[MIT](LICENSE)；模型许可独立适用。
+[MITNC-1.0](LICENSE)；模型许可独立适用。
